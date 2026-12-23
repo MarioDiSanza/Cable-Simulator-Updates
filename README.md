@@ -1,2 +1,2 @@
-# Watch-TV-Updates
-Signed Watch TV Android TV updates from cablesimulator main. No channels or credentials included.
+# Cable Simulator Update Repo
+Updates for Cable Simulator without exposing the good stuff.
